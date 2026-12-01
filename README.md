@@ -7,7 +7,7 @@ Software Engineer
 
 Explore my projects showcasing my passion for coding in Python and SQL , from web development with Django to data analysis with Pandas.
 
-* 🌍  I'm based in India
+* 🌍  I'm based in Chicago 
 * ✉️  You can contact me at [mdadnan1446@gmail.com](mailto:mdadnan1446@gmail.com)
 * 🧠  I'm learning NumPy, Pandas, scikit-learn, Flask, Django
 * 🤝  I'm open to collaborating on projects related to Data Science and AI !
